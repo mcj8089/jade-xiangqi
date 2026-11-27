@@ -1,0 +1,25 @@
+Jade Xiangqi — Game Info (English)
+==================================
+
+Title:
+Jade Xiangqi — Traditional Chinese Chess
+
+Category:
+Board Game (Strategy · Chinese Chess · Turn-Based · 2D · Single-player vs AI · Browser · Free)
+
+TAGS:
+Board Game, Strategy, Xiangqi, Chinese Chess, Turn-Based, 2D, Single-player, vs AI, Difficulty Levels, Undo Move, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Mouse Controls, Touch Controls, Brain Game
+
+Short Description:
+Jade Xiangqi is a browser-ready traditional Chinese chess game wrapped in a VIP casino-table look — emerald green felt, mahogany and brass rails, and red/black chip-style pieces. You play Red and move first on the classic 9-file, 10-rank board with the Chu River dividing the two sides. Two difficulty levels (Novice depth 3, Intermediate depth 4), undo, board zoom, an in-game guide, and a best-game tracker. Free to play in your browser, no download, mouse or touch.
+
+How to Play:
+The board is the classic xiangqi grid: nine files across and ten ranks deep, with the Chu River and Han border running between the two palace zones. You play the red chips at the bottom and you move first; the engine plays the black chips at the top. The pieces use standard Western notation — K for the General (the king), A for the Advisors, B for the Elephant, N for the Horse, R for the Chariot, C for the Cannon and P for the Soldiers — but the movement rules are the classic Chinese chess rules, one-to-one.
+
+The controls are point-and-tap. Click any red chip you own, and every legal destination lights up with a gold chip marker. Click a lit point to make the move — a gold ring marks squares where you can capture an enemy piece. There's no drag-and-drop required on mobile, so tapping works just as well as mouse play.
+
+The win condition is simple: capture the black General. There's no separate check rule, so the game doesn't stop you from moving into danger — the real discipline is keeping your own king out of reach, because if your General gets taken, you lose. After every move, the engine thinks for about half a second and replies, with its search depth, node count and best move displayed live in the side panel.
+
+Two difficulty levels are open: Novice runs a depth-3 search (relaxed, good for learning), and Intermediate runs depth-4 (sharp enough to punish lazy openings). The Master level is locked out, reserved as a future option. A full move history is shown in the records panel, and you can UNDO your last move, RESTART a match, or toggle between a wide grand board and a compact board on smaller screens. Your best game is tracked by plies so you can chase your own record.
+
+The art is hand-built around the casino-royale theme: deep emerald felt with a woven nap, mahogany and brass rails, chip-style pieces with ivory and gold rims, red chips for you and black chips for the engine, warm bokeh from a chandelier in the background. Sound effects are synthesized, the game runs full-screen in landscape, and a guided tutorial walks you through the first four moves if you're new to xiangqi. Free, no install — take your seat at the table.
